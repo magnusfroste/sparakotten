@@ -1,0 +1,238 @@
+[
+ {
+  "id": "hej",
+  "text": "Hej! Jag är Kotten. Vad vill du rita i dag? Tryck på en bild."
+ },
+ {
+  "id": "spara",
+  "text": "Sätt fingret på den gröna pricken och följ vägen."
+ },
+ {
+  "id": "hint-start",
+  "text": "Börja vid den gröna pricken."
+ },
+ {
+  "id": "hint-vag",
+  "text": "Oj, du åkte av vägen. Fortsätt där pricken är."
+ },
+ {
+  "id": "visa",
+  "text": "Titta, jag visar. Följ efter mig!"
+ },
+ {
+  "id": "ratt-1",
+  "text": "Snyggt!"
+ },
+ {
+  "id": "ratt-2",
+  "text": "Vad fint du ritar!"
+ },
+ {
+  "id": "ratt-3",
+  "text": "Hurra! Titta, den lever!"
+ },
+ {
+  "id": "ratt-4",
+  "text": "Jättebra spårat!"
+ },
+ {
+  "id": "klar",
+  "text": "Du är en riktig spårare! En gång till?"
+ },
+ {
+  "id": "namn-start",
+  "text": "Nu skriver vi ditt namn! En bokstav i taget."
+ },
+ {
+  "id": "namn-klar",
+  "text": "Där står ditt namn! Så fint du skrev."
+ },
+ {
+  "id": "namn-saknas",
+  "text": "Be en vuxen skriva ditt namn först, under För vuxna."
+ },
+ {
+  "id": "regn",
+  "text": "Det regnar! Dra regnet rakt ner från molnet."
+ },
+ {
+  "id": "vagor",
+  "text": "Rita vågorna. Upp och ner, hela vägen."
+ },
+ {
+  "id": "berg",
+  "text": "Rita bergen. Upp och ner, upp och ner."
+ },
+ {
+  "id": "hopp",
+  "text": "Hjälp bollen att studsa. Hopp, hopp, hopp!"
+ },
+ {
+  "id": "sol",
+  "text": "Rita solen. Runt, hela vägen runt."
+ },
+ {
+  "id": "snigel",
+  "text": "Rita snigelns snäcka. Runt, runt, runt."
+ },
+ {
+  "id": "tal-0",
+  "text": "Noll! Inga alls."
+ },
+ {
+  "id": "tal-1",
+  "text": "Ett!"
+ },
+ {
+  "id": "tal-2",
+  "text": "Två!"
+ },
+ {
+  "id": "tal-3",
+  "text": "Tre!"
+ },
+ {
+  "id": "tal-4",
+  "text": "Fyra!"
+ },
+ {
+  "id": "tal-5",
+  "text": "Fem!"
+ },
+ {
+  "id": "tal-6",
+  "text": "Sex!"
+ },
+ {
+  "id": "tal-7",
+  "text": "Sju!"
+ },
+ {
+  "id": "tal-8",
+  "text": "Åtta!"
+ },
+ {
+  "id": "tal-9",
+  "text": "Nio!"
+ },
+ {
+  "id": "tal-10",
+  "text": "Tio!"
+ },
+ {
+  "id": "bokstav-a",
+  "text": "A, som i apa."
+ },
+ {
+  "id": "bokstav-b",
+  "text": "Be, som i banan."
+ },
+ {
+  "id": "bokstav-c",
+  "text": "Se, som i cykel."
+ },
+ {
+  "id": "bokstav-d",
+  "text": "De, som i dinosaurie."
+ },
+ {
+  "id": "bokstav-e",
+  "text": "E, som i elefant."
+ },
+ {
+  "id": "bokstav-f",
+  "text": "Eff, som i fjäril."
+ },
+ {
+  "id": "bokstav-g",
+  "text": "Ge, som i glass."
+ },
+ {
+  "id": "bokstav-h",
+  "text": "Hå, som i hus."
+ },
+ {
+  "id": "bokstav-i",
+  "text": "I, som i is."
+ },
+ {
+  "id": "bokstav-j",
+  "text": "Ji, som i jordgubbe."
+ },
+ {
+  "id": "bokstav-k",
+  "text": "Kå, som i katt."
+ },
+ {
+  "id": "bokstav-l",
+  "text": "Ell, som i larv."
+ },
+ {
+  "id": "bokstav-m",
+  "text": "Emm, som i mus."
+ },
+ {
+  "id": "bokstav-n",
+  "text": "Enn, som i nyckel."
+ },
+ {
+  "id": "bokstav-o",
+  "text": "O, som i orm."
+ },
+ {
+  "id": "bokstav-p",
+  "text": "Pe, som i paraply."
+ },
+ {
+  "id": "bokstav-q",
+  "text": "Ku. Den har en liten svans."
+ },
+ {
+  "id": "bokstav-r",
+  "text": "Ärr, som i regnbåge."
+ },
+ {
+  "id": "bokstav-s",
+  "text": "Ess, som i sol."
+ },
+ {
+  "id": "bokstav-t",
+  "text": "Te, som i trumma."
+ },
+ {
+  "id": "bokstav-u",
+  "text": "U, som i uggla."
+ },
+ {
+  "id": "bokstav-v",
+  "text": "Ve, som i val."
+ },
+ {
+  "id": "bokstav-w",
+  "text": "Dubbel-ve. Det är två ve bredvid varandra."
+ },
+ {
+  "id": "bokstav-x",
+  "text": "Eks, som i xylofon."
+ },
+ {
+  "id": "bokstav-y",
+  "text": "Y, som i yxa."
+ },
+ {
+  "id": "bokstav-z",
+  "text": "Säta, som i zebra."
+ },
+ {
+  "id": "bokstav-aa",
+  "text": "Å, som i åka pulka."
+ },
+ {
+  "id": "bokstav-ae",
+  "text": "Ä, som i äpple."
+ },
+ {
+  "id": "bokstav-oe",
+  "text": "Ö, som i öga."
+ }
+]

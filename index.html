@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- On skolappar.org Kotten, Skolappar's home button, floats at the top left: the 80 × 80 px there stay
+       empty (style.css, .bar). -->
+  <title>Spåra med Kotten – siffror och bokstäver</title>
+  <meta name="description" content="Spåra med fingret tillsammans med Kotten: regn, vågor och en snigel, siffrorna 0–10, stora bokstäver med Å, Ä och Ö – och ditt eget namn. För förskolan.">
+  <meta name="theme-color" content="#2e9e5b">
+  <meta name="skolappar:version" content="1.0.0">
+  <meta name="skolappar:updated" content="2026-12-05">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+  <!-- Skolappar's snippet: anonymous counts of how the app is used, for its maker. Remove the line to opt out. -->
+  <script src="https://www.skolappar.org/kotten.js" defer></script>
+</head>
+<body>
+  <main id="app" class="app">
+    <header class="bar">
+      <button class="icon-button" id="home" type="button" aria-label="Tillbaka till bilderna" hidden>🏠</button>
+      <div class="progress" id="progress" role="progressbar" aria-label="Hur långt du har kommit" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0" hidden></div>
+      <button class="icon-button" id="speak" type="button" aria-label="Säg det igen">🗣️</button>
+      <button class="icon-button" id="sound" type="button" aria-label="Ljud på" aria-pressed="true">🔊</button>
+    </header>
+
+    <!-- Start: Kotten and four pictures – nothing to read -->
+    <section class="screen" id="start">
+      <div class="hello">
+        <button class="kotten-button" id="hello" type="button" aria-label="Kotten säger hej"><img src="kotten/hej.svg" alt="Kotten vinkar"></button>
+        <p class="bubble" id="hello-text">Hej! Jag är Kotten. Vad vill du rita i dag? Tryck på en bild.</p>
+      </div>
+      <div class="menu" id="menu"></div>
+      <p class="trains">Tränar: finmotorik, siffror och bokstäver – skriftspråk och matematik i Lpfö 18</p>
+      <details class="adult" id="adult">
+        <summary>För vuxna</summary>
+        <form class="name-form" id="name-form">
+          <label for="name-input"><b>Barnets namn</b> – skriv det här, så kan barnet spåra sitt eget namn under ”Mitt namn”. Stora bokstäver A–Ö, högst tio. Namnet sparas bara på den här enheten och skickas ingenstans.</label>
+          <div class="name-row">
+            <input id="name-input" type="text" maxlength="12" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="T.ex. ALVA">
+            <button class="small-button" type="submit">Spara</button>
+            <button class="small-button quiet" type="button" id="name-clear">Ta bort</button>
+          </div>
+          <p class="saved" id="name-saved" aria-live="polite"></p>
+        </form>
+        <p><b>I dag:</b> <span id="today"></span></p>
+        <p><b>Vad barnet övar:</b> att styra fingret längs en väg – först raka streck, vågor, hopp och spiraler, sedan siffrorna 0–10 och de stora bokstäverna A–Ö, och till sist sitt eget namn. Den gröna pricken visar var man börjar, pilarna vilket håll man drar och stjärnan var strecket slutar. När figuren är klar blir den levande: tvåan blir en svan, fyran en segelbåt, åttan en snögubbe. Siffran sägs och räknas med bilder, och bokstaven sägs med ett ord som börjar på den.</p>
+        <p><b>Lpfö 18:</b> förskolan ska ge varje barn förutsättningar att utveckla intresse för skriftspråk och förståelse för symboler och deras kommunikativa funktioner; att utveckla förståelse för tal, antal och ordning; och att utveckla sin motorik – här finmotoriken i fingret, handen och ögat tillsammans.</p>
+        <p><b>Prata om det tillsammans:</b></p>
+        <ul>
+          <li>Leta siffror och bokstäver runt omkring er – på skyltar, mjölkpaketet, hissen. ”Där är en fyra! Vad blir den, tror du?”</li>
+          <li>Rita i luften, i sanden eller med fingret på ryggen: först barnet, sedan du. Säg vart strecket går – uppifrån, runt, ner.</li>
+          <li>Räkna på riktigt efter en siffra: tre kottar, tre steg, tre klappar.</li>
+        </ul>
+        <p>Allt läses upp av Kotten, och pricken, pilarna och stjärnan visar vad barnet ska göra – barnet behöver inte kunna läsa. Fel kostar ingenting: åker fingret av vägen säger Kotten var man fortsätter, och efter två försök visar Kotten vägen. Ingen tid, inga poäng att förlora.</p>
+        <p><b>Gratis – ingen reklam, inga köp, inget sparas utanför enheten.</b> Inga konton och inga uppgifter om barnet. Det som sparas – hur långt barnet kommit, dagens omgångar och namnet om du skriver in det – finns bara på den här enheten.</p>
+        <p>Röst: OmniVoice (k2-fsa, CC BY-NC). Built with Higgs Materials licensed from Boson AI USA, Inc., Copyright Boson AI USA, Inc., All Rights Reserved and Meta Llama 3 licensed under the Meta Llama 3 Community License, Copyright Meta Platforms, Inc., All Rights Reserved.</p>
+        <p>Kotten är Skolappars figur. Bilderna är ritade för Skolappars förskoleappar.</p>
+      </details>
+      <p class="version" id="version"></p>
+      <p class="version">Röst: OmniVoice · CC BY-NC</p>
+    </section>
+
+    <!-- A figure to trace: the board, and Kotten saying what to do -->
+    <section class="screen" id="task" hidden>
+      <div class="stage" id="stage">
+        <svg class="board" id="board" role="img" aria-label="Spåra med fingret" preserveAspectRatio="xMidYMid meet"></svg>
+        <img class="pic" id="pic" alt="" hidden>
+        <div class="count" id="count" aria-live="polite"></div>
+      </div>
+      <div class="say">
+        <img class="kotten" id="kotten" src="kotten/vantar.svg" alt="Kotten">
+        <p class="bubble" id="prompt" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- The end of a round: Kotten cheers, what was traced, and one big way on -->
+    <section class="screen" id="done" hidden>
+      <div class="hero">
+        <img class="kotten big" src="kotten/jublar.svg" alt="Kotten jublar">
+        <div class="reward" id="reward" aria-hidden="true"></div>
+      </div>
+      <div class="shelf" id="shelf" role="img"></div>
+      <p class="stars" id="result"></p>
+      <p class="bubble done-text" id="done-text"></p>
+      <div class="done-buttons">
+        <button class="primary" id="again" type="button" aria-label="En gång till">↻ <span>En gång till</span></button>
+        <button class="secondary" id="back" type="button" aria-label="Tillbaka till bilderna">🏠</button>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

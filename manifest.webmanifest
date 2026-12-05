@@ -1,0 +1,11 @@
+{
+  "name": "Spåra med Kotten – siffror och bokstäver",
+  "short_name": "Spåra",
+  "lang": "sv",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f5f1e6",
+  "theme_color": "#2e9e5b",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
